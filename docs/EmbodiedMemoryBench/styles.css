@@ -46,6 +46,7 @@ a,button,select { -webkit-tap-highlight-color: transparent; touch-action: manipu
 .hero-content { position: relative; z-index: 1; width: min(1360px,calc(100% - 56px)); margin: auto; padding: 78px 0 67px; text-align: center; }
 .hero-content { display: flex; flex-direction: column; }
 .hero-title-row { order: 1; }
+.venue-badge { order: 0; align-self: center; margin: 0 0 22px; padding: 6px 18px; border: 1px solid rgba(143,50,21,.3); border-radius: 999px; background: rgba(255,255,255,.78); color: var(--teal-dark); font-size: 14px; line-height: 1.4; font-weight: 820; letter-spacing: 1.6px; }
 .paper-subtitle { order: 2; }
 .hero-authors { order: 3; }
 .affiliation { order: 4; }
