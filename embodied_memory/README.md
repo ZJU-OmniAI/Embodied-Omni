@@ -237,14 +237,13 @@ EmbodiedMemoryBench/
 
 ## Citation
 
-If you use EMem-Bench or Embodied-Memorizer, please cite our AAAI 2027 paper.
+If you use EMem-Bench or Embodied-Memorizer, please cite the accompanying paper.
 
 ```bibtex
-@inproceedings{embodiedmemorybench,
+@misc{embodiedmemorybench,
   title         = {EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks},
   author        = {Liang, Lizhou and Zhong, Xinyu and Pan, Miao and Zhou, Xiaohe and Liu, Xuanyu and Li, Qinfeng and Li, Peng and Chen, Jintao and Zhang, Xuhong and Zhang, Wenqi},
-  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year          = {2027},
+  year          = {2026},
   eprint        = {2609.28236},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
