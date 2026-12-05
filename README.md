@@ -13,6 +13,7 @@ Long-horizon task planning · environment-state reasoning · self-reflection · 
 <a href="./LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Mulan_PSL_v2-yellow"></a>
 <a href="https://arxiv.org/abs/2503.21696"><img alt="arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=B31B1B"></a>
 <a href="https://aclanthology.org/2026.acl-long.1910/"><img alt="ACL 2026" src="https://img.shields.io/badge/ACL_2026-Main-EE3F24"></a>
+<a href="./embodied_memory/"><img alt="AAAI 2027" src="https://img.shields.io/badge/AAAI_2027-EmbodiedMemory--Bench-1F4E9D"></a>
 <a href="https://huggingface.co/datasets/zwq2018/embodied_reasoner"><img alt="Hugging Face" src="https://img.shields.io/badge/Data_and_Models-Hugging_Face-FFD21E?logo=huggingface&amp;logoColor=FFD21E"></a>
 [![Papers with Code: SOTA on RxR-CE](https://paperswithcode.co/api/v1/papers/2608.17512/leaderboard-badge.svg?eval=40727&live=1)](https://paperswithcode.co/api/v1/papers/2608.17512/leaderboard-badge-link?eval=40727)
 
@@ -52,7 +53,7 @@ Three projects live here today, covering complementary parts of physical-world c
 |---|---|---|---|
 | 🔍 **[Embodied-Reasoner](./embodied_reasoner/)** | An **embodied reasoning model** for the physical world: it plans long-horizon tasks, reasons about the state of its environment, and reflects on its own actions while it keeps interacting. | Indoor agent in AI2-THOR (107 scenes) | **ACL 2026 Main** ✅ |
 | 🧭 **[Embodied-Navigator](./embodied_navigator/)** | A vision-language **navigation** framework: the VLM points at a pixel instead of regressing coordinates, thinks only at critical nodes, compresses history into anchors, and is aligned with Two-Level GRPO. | Habitat R2R-CE / RxR-CE + Unitree Go2 quadruped | <a href="https://arxiv.org/abs/2608.17512"><img alt="arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=B31B1B"></a> |
-| 🧠 **[EmbodiedMemory-Bench](./embodied_memory/)** | A benchmark for **embodied memory**: agents must retain observations, update world state, learn from interaction outcomes, and transfer experience across later tasks. | AI2-THOR & ProcTHOR · 2,554 episodes | <a href="https://arxiv.org/abs/2609.28236"><img alt="arXiv 2609.28236" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=B31B1B"></a> |
+| 🧠 **[EmbodiedMemory-Bench](./embodied_memory/)** | A benchmark for **embodied memory**: agents must retain observations, update world state, learn from interaction outcomes, and transfer experience across later tasks. | AI2-THOR & ProcTHOR · 2,554 episodes | **AAAI 2027** ✅ <a href="https://arxiv.org/abs/2609.28236"><img alt="arXiv 2609.28236" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=B31B1B"></a> |
 
 Common design principles across the series:
 
@@ -156,6 +157,8 @@ Six representative zero-shot trials, drawn from the 100-episode real-world evalu
 
 **Benchmarking Embodied Memory for Long-Horizon Embodied Tasks**
 
+*AAAI 2027*
+
 [📄 Paper](https://arxiv.org/abs/2609.28236) · [🌐 Project page](https://zju-omniai.github.io/Embodied-Omni/EmbodiedMemoryBench/) · [🤗 Dataset](https://huggingface.co/datasets/lzLiang/EmbodiedMemoryBench) · [📂 Code](./embodied_memory/)
 
 </div>
@@ -197,7 +200,7 @@ Embodied-Omni/
 │   ├── src/server/           # FastAPI + ROS2 service for the Unitree Go2
 │   ├── config/ scripts/      # Experiment configs and launch scripts
 │   └── docs/                 # Project homepage, figures, deployment videos
-├── embodied_memory/          # Embodied memory benchmark and memory system
+├── embodied_memory/          # AAAI 2027 · embodied memory benchmark and memory system
 │   ├── src/                  # EMem-Bench and Embodied-Memorizer packages
 │   ├── assets/               # Paper and project figures
 │   └── pyproject.toml        # Package and optional dependencies
@@ -224,6 +227,7 @@ Each project ships its own environment setup; do not mix them in one conda envir
 
 ## 📰 News
 
+- **2026.11** — EmbodiedMemory-Bench accepted to **AAAI 2027**.
 - **2026.09** — EmbodiedMemory-Bench joins the repository with 2,554 episodes, the Embodied-Memorizer baseline, and its public evaluation code.
 - **2026.08** — Embodied-Navigator joins the repository; `zwq2018/embodied_reasoner` becomes **`ZJU-OmniAI/Embodied-Omni`**, the home of the whole series.
 - **2026.04** — Embodied-Reasoner accepted to **ACL 2026 Main Conference**.
@@ -296,13 +300,14 @@ If you find this series useful, please cite the corresponding paper.
 </details>
 
 <details>
-<summary><b>EmbodiedMemory-Bench</b></summary>
+<summary><b>EmbodiedMemory-Bench</b> (AAAI 2027)</summary>
 
 ```bibtex
-@misc{embodiedmemorybench,
+@inproceedings{embodiedmemorybench,
   title         = {EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks},
   author        = {Liang, Lizhou and Zhong, Xinyu and Pan, Miao and Zhou, Xiaohe and Liu, Xuanyu and Li, Qinfeng and Li, Peng and Chen, Jintao and Zhang, Xuhong and Zhang, Wenqi},
-  year          = {2026},
+  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year          = {2027},
   eprint        = {2609.28236},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},

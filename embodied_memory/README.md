@@ -13,6 +13,7 @@
 <p><sup>1</sup> Zhejiang University · <sup>2</sup> Central South University · <sup>3</sup> Institute of Software, Chinese Academy of Sciences</p>
 
 <p>
+  <img src="https://img.shields.io/badge/AAAI-2027-1F4E9D?style=for-the-badge" alt="AAAI 2027">
   <a href="https://arxiv.org/abs/2609.28236"><img src="https://img.shields.io/badge/PAPER-arXiv%3A2609.28236-BB2424?style=for-the-badge" alt="Paper: arXiv 2609.28236"></a>
   <a href="https://zju-omniai.github.io/Embodied-Omni/EmbodiedMemoryBench/"><img src="https://img.shields.io/badge/PROJECT%20PAGE-EMEM--BENCH-176B70?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project page"></a>
   <a href="https://huggingface.co/datasets/lzLiang/EmbodiedMemoryBench"><img src="https://img.shields.io/badge/DATASET-HUGGING%20FACE-F2B632?style=for-the-badge&logo=huggingface&logoColor=white" alt="Dataset on Hugging Face"></a>
@@ -33,6 +34,10 @@
 <p align="center">
   <img src="assets/task-overview.png" alt="Overview of EmbodiedMemory-Bench" width="920">
 </p>
+
+## News
+
+- **2026.11** — EmbodiedMemory-Bench is accepted to **AAAI 2027**.
 
 <!-- hf-downloads:start -->
 
@@ -232,13 +237,14 @@ EmbodiedMemoryBench/
 
 ## Citation
 
-If you use EMem-Bench or Embodied-Memorizer, please cite the accompanying paper.
+If you use EMem-Bench or Embodied-Memorizer, please cite our AAAI 2027 paper.
 
 ```bibtex
-@misc{embodiedmemorybench,
+@inproceedings{embodiedmemorybench,
   title         = {EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks},
   author        = {Liang, Lizhou and Zhong, Xinyu and Pan, Miao and Zhou, Xiaohe and Liu, Xuanyu and Li, Qinfeng and Li, Peng and Chen, Jintao and Zhang, Xuhong and Zhang, Wenqi},
-  year          = {2026},
+  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year          = {2027},
   eprint        = {2609.28236},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
